@@ -295,3 +295,16 @@ namespace AudioSplitter
                 buffers.Clear();
             }
 
+            if (!IsDisposed)
+            {
+                btnToggle.Text = "▶ Запустить дублирование";
+                btnToggle.BackColor = Color.FromArgb(220, 245, 220);
+                devicesList.Enabled = true;
+                btnRefresh.Enabled = true;
+                numLatency.Enabled = true;
+                lblStatus.Text = "Статус: Остановлено";
+                lblStatus.ForeColor = Color.DimGray;
+            }
+        }
+    }
+}
